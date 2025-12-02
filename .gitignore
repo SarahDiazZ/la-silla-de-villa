@@ -1,0 +1,20 @@
+# dependencies
+node_modules
+.pnpm-debug.log*
+
+# next.js
+/.next/
+/out/
+
+# env files - IMPORTANT: never commit these!
+.env*.local
+.env
+
+# vercel
+.vercel
+
+# macOS
+.DS_Store
+
+# misc
+*.log
